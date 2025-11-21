@@ -15,7 +15,7 @@ h1 {
 .rect {
     background-color: rgb(255, 255, 255);
     width: 600px;
-    height: 600px;
+    height: auto;
     border-radius: 10px;
 }
 
@@ -29,13 +29,13 @@ form {
     margin: 20px;
 }
 
-.name , .passcode , .info , .income {
+.name , .passcode , .info , .income , .pic{
     display: flex;
     justify-content: space-between;
     gap: 1em;
 }
 
-.firstname , .lastname , .email , .password , .confirmpass , .Source , .range , .bio{
+.firstname , .lastname , .email , .password , .confirmpass , .Source , .range , .bio , .pf , .age{
     display: flex;
     flex-direction: column;
     flex-grow: 1;
